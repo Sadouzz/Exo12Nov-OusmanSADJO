@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ihSpexuAhMQ=",
+  "success": true,
+  "projectFilePath": "D:\\Licence\\Licence 3\\Semestre 1\\C-Sharp\\devoir12Nov\\ConsoleApp1\\ConsoleApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ousma\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.0\\microsoft.extensions.dependencyinjection.8.0.0.nupkg.sha512",
+    "C:\\Users\\ousma\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
